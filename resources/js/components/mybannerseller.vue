@@ -27,6 +27,8 @@ const seller = usePage().props.seller
 
     </div>
   </section>
+<!-- <p>{{ seller.location || $t('app.Welcome to Lizym')}}</p>
+<p>{{ seller.name || $t('app.Welcome to Lizym')}}</p> -->
 </template>
 
 
