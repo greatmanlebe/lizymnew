@@ -5,7 +5,7 @@ use Inertia\Inertia;
 use App\Models\Product;
 use Illuminate\Http\Request;
 
-class Searchcontroller extends Controller
+class SearchController extends Controller
 {
      public function index(Request $request)
         {
