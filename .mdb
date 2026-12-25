@@ -1,0 +1,10 @@
+{
+  "projectName": "lizym",
+  "meta": {
+    "type": "backend"
+  },
+  "backend": {
+    "platform": "php-laravel"
+  },
+  "hash": "982f7c1f"
+}

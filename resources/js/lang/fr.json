@@ -1,0 +1,244 @@
+{
+
+  "search_placeholder": "Rechercher des produits...",
+    "search_btn": "Rechercher",
+  "cat_all": "Tous",
+  "cat_electronics": "Électronique",
+  "cat_fashion": "Mode",
+  "cat_sports": "Sports",
+  "cat_home": "Maison",
+  "cat_accessories": "Accessoires",
+
+
+
+
+
+
+  "products": {
+    "title": "Produits",
+    "category": "Catégorie",
+    "delete": "Supprimer le produit",
+    "no_products": "Aucun produit trouvé"
+  },
+
+
+
+  "app": {
+    "login_required": "Tu dois être connecté à ton compte client pour passer à la caisse.",
+"Choose image":"Choisir une image:",
+                "Shop Banner":"Bannière du shop",
+        "Update Shop Banner":"Mettre à jour la bannière du shop",
+        "must_verify": "Vous devez être vérifié pour ajouter des produits",
+"No":"Aucun commentaire enregistré pour l'instant.",
+"Update Biography / Comment":"Mettre à jour la biographie / Commentaire",
+    "welcome": "Bienvenue dans notre boutique",
+    "Updating...":"Mise à jour...",
+    "modify":"modifier",
+            "My Shop":"Partage ma boutique",
+                    "No banner uploaded yet":"Aucune bannière téléchargée pour le moment",
+    "editproduct":"Modifier le produit",
+    "Update":"Mettre à jour",
+    "Your Saved Comment:":"Votre commentaire enregistré :",
+    "Tell":"Parlez à vos clients de votre boutique...",
+            "wel": "Bienvenue ",
+            "swel": "Bienvenue chez ",
+    "login": "Connexion",
+         "Your Products":"Vos produits", 
+    "slogin": "Connexion a Votre Compte partenaire",
+    "You have no products yet":"Vous n'avez encore aucun produit.",
+    "logout": "Déconnexion",
+    "View My Shop":"Voir ma boutique",
+        "+ Add Product":"Ajouter un produit",
+    "password": "Mot de passe",
+    "sign up":"S'inscrire",
+    "location":"Localisation",
+    "tel":"Numero de Telephone",
+    "already have an account":"Vous avez déjà un compte ?",
+    "Dont have an account":"Vous n'avez pas de compte ?",
+    "register": "S'inscrire",
+    "add_to_cart": "Ajouter au panier",
+    "cart": "panier",
+    "checkout": "Passer à la caisse",
+    "your_conversations": "Vos conversations",
+    "send_message": "Envoyer un message",
+    "seller_dashboard": "Tableau de bord vendeur",
+    "products": "Produits",
+    "price": "Prix",
+    "description": "Description",
+    "delete": "Supprimer",
+        "statue":"statue",
+        "verify":"Se faire certifier",
+    "edit": "Modifier",
+    "save": "Enregistrer",
+    "about": "Apropos",
+    "shop": "Boutique",
+        "name": "Nom complet",
+    "slug": "Nom de la Boutique",     
+    "create": "Cree un compte partenaire",
+    "Welcome to Lizym": "Bienvenue chez Lizym",
+    "learn more": "Connectez-vous à votre compte vendeur",
+    "Become a partner":"Devenez partenaire",
+        "text": "Découvrez des produits exceptionnels à des prix imbattables",
+    "home": "Vendeurs"
+  },
+"validation": {
+    "email_taken": "Cet email est déjà utilisé.",
+    "slug_taken": "Ce nom de boutique est déjà pris.",
+        "log_taken": "L'adresse e-mail ou le mot de passe sont incorrects.",
+    "pass_taken": "Le mot de passe doit comporter plus de 6 caractères.",
+        "similar": "Produits similaires"
+  }
+  ,
+  
+  "product": {
+    "add_title": "Ajouter un nouveau produit",
+    "name": "Nom du produit",
+    "name_placeholder": "Entrez le nom du produit",
+    "price": "Prix",
+    "price_placeholder": "0.00",
+    "image": "URL de l'image",
+    "image_placeholder": "https://exemple.com/image.jpg",
+    "category": "Catégorie",
+    "category_placeholder": "Sélectionnez une catégorie",
+    "description": "Description",
+    "description_placeholder": "Décrivez votre produit",
+    "save": "Enregistrer le produit"
+  },
+  "categories": {
+    "electronics": "Électronique",
+    "fashion": "Mode",
+    "sports": "Sport",
+    "home": "Maison",
+    "accessories": "Accessoires"
+  },
+    "inbox": {
+    "title": "Messages des acheteurs",
+    "empty": "Aucune conversation pour le moment."
+  },
+  "admin": {
+    "login": {
+      "title": "Connexion Administrateur",
+      "email": "Adresse e-mail",
+      "email_placeholder": "exemple.com",
+      "password": "Mot de passe",
+      "password_placeholder": "••••••••",
+      "button": "Se connecter",
+      "processing": "Traitement..."
+    },
+    "chats": {
+    "title": "Chats with Sellers",
+    "seller": "Seller",
+    "buyer": "Buyer",
+    "last_message": "Last Message",
+    "actions": "Actions",
+    "open": "Open",
+    "conversation_with": "Conversation between",
+    "type_message": "Type a message...",
+    "send": "Send",
+        "new_message": "Nouveau message",
+    "choose_seller": "Choisir un vendeur",
+    "message": "Message"
+  }
+
+
+  } ,
+   "dashboard": {
+    "title": "Tableau de bord administrateur",
+    "total_sellers": "Vendeurs totaux",
+    "pending_certifications": "Certifications en attente",
+    "verified_sellers": "Vendeurs vérifiés",
+    "gold_sellers": "Vendeurs Gold",
+    "platinum_sellers": "Vendeurs Platinum",
+    "rejected_sellers": "Vendeurs rejetés",
+    "seller_growth": "Croissance des vendeurs",
+    "certification_distribution": "Répartition des certifications",
+    "pending": "En attente",
+    "verified": "Vérifié",
+    "gold": "Gold",
+    "platinum": "Platinum",
+    "rejected": "Rejeté",
+     "messages": "Messages",
+       "write_message": "Écrire un message"
+  }
+  ,
+  "sellers": {
+  "title": "Liste des vendeurs",
+  "email": "Email",
+  "products": "Produits",
+  "certification": "Certification",
+  "view_profile": "Voir le profil",
+      "view_products": "Voir les produits"
+}
+,
+  "docs": {
+    "upload_title": "Télécharger Vos Documents",
+    "type": "Type de Document",
+    "type_placeholder": "ex : Carte d'identité, Licence",
+    "choose_file": "Choisir un Fichier",
+    "upload_btn": "Télécharger",
+    "your_docs": "Vos Documents Téléchargés",
+    "file": "Fichier",
+    "status": "Statut",
+    "view": "Voir",
+    "pending": "En attente",
+    "approved": "Approuvé",
+
+    "rejected": "Rejeté", 
+     "upload_text": "Télécharge tes papiers d'identité ou d'entreprise pour vérifier ton compte vendeur."
+  }
+,
+"about": {
+    "title": "À Propos de Notre Marketplace",
+    "intro_1": "Bienvenue sur notre marketplace — une plateforme conçue pour connecter acheteurs et vendeurs de manière simple, sécurisée et transparente.",
+    "intro_2": "Que vous soyez ici pour acheter, vendre ou développer votre activité, notre mission est d'offrir une expérience fluide à tous.",
+    "intro_3": "Nous croyons en l'autonomisation des vendeurs locaux, en la confiance et en l'accessibilité du commerce en ligne.",
+
+    "become_seller_title": "Comment Devenir Vendeur",
+    "become_seller_intro": "Devenir vendeur sur notre plateforme est simple et ouvert à tous. Suivez ces étapes pour commencer :",
+    "become_seller_step1": "Créer un Compte Vendeur — Inscrivez-vous avec votre email et vos informations de base.",
+    "become_seller_step2": "Compléter Votre Profil — Ajoutez votre nom, votre localisation et vos coordonnées.",
+    "become_seller_step3": "Télécharger Vos Documents — Fournissez une pièce d'identité valide pour vérifier votre identité.",
+    "become_seller_step4": "Attendre l'Approbation — Notre équipe vérifie l'authenticité de vos documents.",
+    "become_seller_step5": "Commencer à Vendre — Une fois vérifié, vous pouvez ajouter des produits et gérer votre boutique.",
+
+    "cert_title": "Certification des Vendeurs",
+    "cert_intro": "La certification est essentielle pour instaurer la confiance entre vendeurs et acheteurs. Les vendeurs certifiés bénéficient d'une meilleure visibilité, d'une crédibilité accrue et de plus de fonctionnalités.",
+    "cert_how_title": "Comment Fonctionne la Certification",
+    "cert_step1": "Télécharger les Documents Requis — Carte d'identité, licence commerciale ou autres documents valides.",
+    "cert_step2": "Vérification des Documents — Notre équipe vérifie l'authenticité et la complétude.",
+    "cert_step3": "Statut de Certification — Vous pouvez recevoir l'un des statuts suivants :",
+    "cert_pending": "En attente — Vos documents sont en cours de vérification.",
+    "cert_verified": "Vérifié — Vous êtes officiellement certifié.",
+    "cert_rejected": "Rejeté — Vos documents étaient invalides ou incomplets.",
+    "cert_end": "Une fois certifié, vous pouvez ajouter des produits, gérer votre boutique et recevoir des messages des acheteurs.",
+
+    "values_title": "Nos Valeurs",
+    "value_trust": "Confiance — Nous vérifions les vendeurs pour garantir un environnement sûr.",
+    "value_transparency": "Transparence — Communication claire entre acheteurs et vendeurs.",
+    "value_accessibility": "Accessibilité — Tout le monde peut rejoindre et commencer à vendre.",
+    "value_support": "Support — Notre équipe est là pour vous accompagner.",
+
+    "terms_title": "Conditions & Responsabilités",
+    "term_1": "Les vendeurs doivent fournir des informations exactes sur leurs produits.",
+    "term_2": "Les documents faux ou trompeurs entraîneront la suspension du compte.",
+    "term_3": "Les acheteurs et vendeurs doivent communiquer avec respect.",
+    "term_4": "Les articles illégaux ou interdits sont strictement interdits.",
+    "term_5": "Nous nous réservons le droit de supprimer tout contenu violant nos règles.",
+    "terms_end": "En utilisant notre plateforme, vous acceptez de respecter ces directives pour maintenir un environnement sûr et équitable."
+  }
+  ,
+    "footer": {
+    "brand": "Lizym",
+    "description": "Votre boutique unique pour tout ce dont vous avez besoin.",
+    "follow_us": "Suivez-nous",
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "twitter": "Twitter",
+    "rights": "© 2026 Lizym. Tous droits réservés."
+  }
+
+
+}
+
+
+

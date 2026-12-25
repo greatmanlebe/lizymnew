@@ -1,0 +1,237 @@
+{
+
+
+  "products": {
+    "title": "Products",
+    "category": "Category",
+    "delete": "Delete Product",
+    "no_products": "No products found"
+  },
+
+
+  "search_placeholder": "Search products...",
+    "search_btn": "Search",
+  "cat_all": "All",
+  "cat_electronics": "Electronics",
+  "cat_fashion": "Fashion",
+  "cat_sports": "Sports",
+  "cat_home": "Home",
+  "cat_accessories": "Accessories",
+
+  "app": {
+    "login_required": "You need to be logged into your account to check out.",
+"Choose image":"Choose image:",
+        "must_verify": "You must be verified to add products",
+        "Update Biography / Comment":"Update Biography / Comment",
+        "Updating...":"Updating...",
+        "Update":"Update",
+
+                "No banner uploaded yet":"No banner uploaded yet",
+        "Update Shop Banner":"Update Shop Banner",
+                "Shop Banner":"Shop Banner",
+        "Your Saved Comment:":"Your Saved Comment:",
+        "modify":"modify",
+        "editproduct":"Edit product",
+        "Tell":"Tell your customers something about your shop... ",
+"No":"No comment saved yet.",
+    "welcome": "Welcome",
+        "wel": "Welcome",
+        "swel": "Welcome at ",
+     "Your Products":"Your Products", 
+    "login": "Login",
+    "You have no products yet":"You have no products yet.",
+    "slogin": "Seller Login",
+    "View My Shop":"View My Shop",
+        "My Shop":"Share My Shop",
+    "logout": "Logout",
+    "+ Add Product":"Add Product",
+    "password": "Password",
+    "sign up": "Sign up",
+    "location":"location",
+    "tel":"Telephone Number",
+    "already have an account":"Already have an account?",
+    "Dont have an account":"Don't have an account?",
+    "register": "Register",
+    "add_to_cart": "Add to cart",
+    "cart": "cart",
+    "checkout": "Checkout",
+    "your_conversations": "Your conversations",
+    "send_message": "Send message",
+    "seller_dashboard": "Seller dashboard",
+    "products": "Products",
+    "price": "Price",
+    "description": "Description",
+    "delete": "Delete",
+    "edit": "Edit",
+    "save": "Save",
+    "shop": "Shop",
+    "about": "About",
+    "home": "Sellers",
+
+    "verify":"Get certified",
+    "statue":"statue",
+    "name": "Full name",
+    "slug": "Shop name",    
+    "create": "Create A Seller Account",
+    "learn more": "Login to your seller acount",
+    "Become a partner":"Become a partner",
+    "text": "Discover amazing products at unbeatable prices",
+    "Welcome to Lizym": "Welcome to Lizym"  
+  },
+"validation": {
+    "email_taken": "This email is already registered.",
+    "slug_taken": "This shop name is already taken.",
+    "log_taken": "The Email or password are incorrect.",
+    "pass_taken": "Password most have more than 6 character.",
+    "similar": "Similar Products"
+  },
+  
+  "product": {
+    "add_title": "Add New Product",
+    "name": "Product Name",
+    "name_placeholder": "Enter product name",
+    "price": "Price",
+    "price_placeholder": "0.00",
+    "image": "Image URL",
+    "image_placeholder": "https://example.com/image.jpg",
+    "category": "Category",
+    "category_placeholder": "Select category",
+    "description": "Description",
+    "description_placeholder": "Describe your product",
+    "save": "Save Product"
+  },
+  "categories": {
+    "electronics": "Electronics",
+    "fashion": "Fashion",
+    "sports": "Sports",
+    "home": "Home",
+    "accessories": "Accessories"
+  },
+    "inbox": {
+    "title": "Buyer Messages",
+    "empty": "No conversations yet."
+  },
+  "admin": {
+    "login": {
+      "title": "Admin Login",
+      "email": "Email",
+      "email_placeholder": "example.com",
+      "password": "Password",
+      "password_placeholder": "••••••••",
+      "button": "Login",
+      "processing": "Processing..."
+    },
+    "chats": {
+        "title": "Chats with Sellers",
+        "seller": "Seller",
+        "buyer": "Buyer",
+        "last_message": "Last Message",
+        "actions": "Actions",
+        "open": "Open",
+        "conversation_with": "Conversation between",
+        "type_message": "Type a message...",
+        "send": "Send",
+            "new_message": "New Message",
+    "choose_seller": "Choose a seller",
+    "message": "Message"
+      }
+  },
+    "dashboard": {
+      "title": "Admin Dashboard",
+      "total_sellers": "Total Sellers",
+      "pending_certifications": "Pending Certifications",
+      "verified_sellers": "Verified Sellers",
+      "gold_sellers": "Gold Sellers",
+      "platinum_sellers": "Platinum Sellers",
+      "rejected_sellers": "Rejected Sellers",
+      "seller_growth": "Seller Growth",
+      "certification_distribution": "Certification Distribution",
+      "pending": "Pending",
+      "verified": "Verified",
+      "gold": "Gold",
+      "platinum": "Platinum",
+      "rejected": "Rejected",
+       "messages": "Messages",
+        "write_message": "Write Message"
+    },
+"sellers": {
+  "title": "Sellers List",
+  "email": "Email",
+  "products": "Products",
+  "certification": "Certification",
+  "view_profile": "View Profile",
+      "view_products": "View Products"
+}
+,
+  "docs": {
+    "upload_title": "Upload Your Documents",
+    "type": "Document Type",
+    "type_placeholder": "e.g. ID Card, License",
+    "choose_file": "Choose File",
+    "upload_btn": "Upload",
+    "your_docs": "Your Uploaded Documents",
+    "file": "File",
+    "status": "Status",
+    "view": "View",
+    "pending": "Pending",
+    "approved": "Approved",
+    "rejected": "Rejected",
+        "upload_text": "Upload your identity or business documents to verify your seller account."
+
+  }
+
+,
+"about": {
+    "title": "About Our Marketplace",
+    "intro_1": "Welcome to our online marketplace — a platform built to connect buyers and sellers in a simple, secure, and transparent way.",
+    "intro_2": "Whether you're here to shop, sell, or grow your business, our mission is to provide a smooth experience for everyone.",
+    "intro_3": "We believe in empowering local sellers, promoting trust, and making online commerce accessible to all.",
+
+    "become_seller_title": "How to Become a Seller",
+    "become_seller_intro": "Becoming a seller on our platform is easy and open to everyone. Follow these steps to get started:",
+    "become_seller_step1": "Create a Seller Account — Register using your email and basic information.",
+    "become_seller_step2": "Complete Your Profile — Add your name, location, and contact details.",
+    "become_seller_step3": "Upload Your Documents — Provide valid identification to verify your identity.",
+    "become_seller_step4": "Wait for Approval — Our team reviews your documents to ensure authenticity.",
+    "become_seller_step5": "Start Selling — Once verified, you can add products and manage your shop.",
+
+    "cert_title": "Seller Certification",
+    "cert_intro": "Certification is an important part of building trust between sellers and buyers. Certified sellers enjoy increased visibility, better credibility, and access to more features.",
+    "cert_how_title": "How Certification Works",
+    "cert_step1": "Upload Required Documents — ID card, business license, or other valid documents.",
+    "cert_step2": "Document Review — Our team checks authenticity and completeness.",
+    "cert_step3": "Certification Status — You may receive one of the following:",
+    "cert_pending": "Pending — Your documents are under review.",
+    "cert_verified": "Verified — You are officially certified.",
+    "cert_rejected": "Rejected — Your documents were invalid or incomplete.",
+    "cert_end": "Once certified, you can add products, manage your shop, and receive messages from buyers.",
+
+    "values_title": "Our Values",
+    "value_trust": "Trust — We verify sellers to ensure a safe shopping environment.",
+    "value_transparency": "Transparency — Clear communication between buyers and sellers.",
+    "value_accessibility": "Accessibility — Anyone can join and start selling.",
+    "value_support": "Support — Our team is here to help you grow.",
+
+    "terms_title": "Terms & Responsibilities",
+    "term_1": "Sellers must provide accurate product information.",
+    "term_2": "Fake or misleading documents will result in account suspension.",
+    "term_3": "Buyers and sellers must communicate respectfully.",
+    "term_4": "Illegal or prohibited items are not allowed on the platform.",
+    "term_5": "We reserve the right to remove any content that violates our policies.",
+    "terms_end": "By using our platform, you agree to follow these guidelines to maintain a safe and fair marketplace for everyone."
+  }
+,  
+"footer": {
+    "brand": "Lizym",
+    "description": "Your one-stop shop for everything you need.",
+    "follow_us": "Follow Us",
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "twitter": "Twitter",
+    "rights": "© 2026 Lizym. All rights reserved."
+  }
+
+
+
+}
+
