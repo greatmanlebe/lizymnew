@@ -1,0 +1,105 @@
+{
+  "_main-BW4HDpnw.css": {
+    "file": "assets/main-BW4HDpnw.css",
+    "src": "_main-BW4HDpnw.css"
+  },
+  "_main-DRpU1lNk.js": {
+    "file": "assets/main-DRpU1lNk.js",
+    "name": "main",
+    "imports": [
+      "resources/js/app.ts"
+    ],
+    "css": [
+      "assets/main-BW4HDpnw.css"
+    ]
+  },
+  "resources/js/app.ts": {
+    "file": "assets/app-cmoUl8M-.js",
+    "name": "app",
+    "src": "resources/js/app.ts",
+    "isEntry": true,
+    "dynamicImports": [
+      "resources/js/pages/About.vue",
+      "resources/js/pages/Addproducts.vue",
+      "resources/js/pages/Home.vue",
+      "resources/js/pages/Shop.vue",
+      "resources/js/pages/login.vue",
+      "resources/js/pages/register.vue"
+    ],
+    "css": [
+      "assets/app-CZPdLI5V.css"
+    ]
+  },
+  "resources/js/pages/About.vue": {
+    "file": "assets/About-DFCtsc25.js",
+    "name": "About",
+    "src": "resources/js/pages/About.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_main-DRpU1lNk.js",
+      "resources/js/app.ts"
+    ]
+  },
+  "resources/js/pages/Addproducts.vue": {
+    "file": "assets/Addproducts-BOYUCHs1.js",
+    "name": "Addproducts",
+    "src": "resources/js/pages/Addproducts.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_main-DRpU1lNk.js"
+    ],
+    "css": [
+      "assets/Addproducts-DsCdWgtc.css"
+    ]
+  },
+  "resources/js/pages/Home.vue": {
+    "file": "assets/Home-CJvgneCr.js",
+    "name": "Home",
+    "src": "resources/js/pages/Home.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_main-DRpU1lNk.js",
+      "resources/js/app.ts"
+    ]
+  },
+  "resources/js/pages/Shop.vue": {
+    "file": "assets/Shop-NI84SJtK.js",
+    "name": "Shop",
+    "src": "resources/js/pages/Shop.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "_main-DRpU1lNk.js",
+      "resources/js/app.ts"
+    ],
+    "css": [
+      "assets/Shop-DB9D2_En.css"
+    ]
+  },
+  "resources/js/pages/login.vue": {
+    "file": "assets/login-Cp6Vl_MI.js",
+    "name": "login",
+    "src": "resources/js/pages/login.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_main-DRpU1lNk.js"
+    ],
+    "css": [
+      "assets/login-YOES09Hj.css"
+    ]
+  },
+  "resources/js/pages/register.vue": {
+    "file": "assets/register-FOpzelLx.js",
+    "name": "register",
+    "src": "resources/js/pages/register.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.ts",
+      "_main-DRpU1lNk.js"
+    ],
+    "css": [
+      "assets/register-CLQZUqYl.css"
+    ]
+  }
+}
