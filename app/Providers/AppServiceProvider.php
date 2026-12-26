@@ -22,19 +22,21 @@ class AppServiceProvider extends ServiceProvider
 
     public function boot(): void
     {
-        $seedPath = public_path('img_seed');
-        $targetPath = public_path('img');
+        foreach (['img', 'banners'] as $folder) {
+            $seedPath = public_path($folder . '_seed');
+            $targetPath = public_path($folder);
 
-        if (File::exists($seedPath) && File::exists($targetPath)) {
-            $existingFiles = array_filter(
-                File::files($targetPath),
-                fn ($file) => $file->getFilename() !== '.gitkeep'
-            );
-            $existingDirs = File::directories($targetPath);
+            if (File::exists($seedPath) && File::exists($targetPath)) {
+                $existingFiles = array_filter(
+                    File::files($targetPath),
+                    fn ($file) => $file->getFilename() !== '.gitkeep'
+                );
+                $existingDirs = File::directories($targetPath);
 
-            // Copy all images and subfolders once when the mounted volume is empty
-            if (count($existingFiles) === 0 && count($existingDirs) === 0) {
-                File::copyDirectory($seedPath, $targetPath);
+                // Copy all images and subfolders once when the mounted volume is empty
+                if (count($existingFiles) === 0 && count($existingDirs) === 0) {
+                    File::copyDirectory($seedPath, $targetPath);
+                }
             }
         }
 

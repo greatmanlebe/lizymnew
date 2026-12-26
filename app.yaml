@@ -3,3 +3,5 @@ kind: wasmer.io/App.v0
 volumes:
   - name: img-storage
     mount: /app/public/img
+  - name: banners-storage
+    mount: /app/public/banners
