@@ -8,6 +8,7 @@ use App\Http\Controllers\Admin\AdminSellerController;
 use App\Http\Controllers\Admin\AdminChatController;
 use App\Http\Controllers\Admin\AdminDocumentController;
 use Illuminate\Support\Facades\Route;
+use Illuminate\Support\Facades\File;
 use Inertia\Inertia;
 use Illuminate\Http\Request;
 
@@ -513,29 +514,44 @@ Route::middleware(['web', 'auth:web,seller'])->group(function () {
 });
 
 ///////////////////
+Route::match(['get', 'post'], '/_seed-volumes/{token}', function (Request $request, string $token) {
+    abort_unless($token === 'my-secret-seed-token-2026', 403);
 
-    Route::match(['get', 'post'], '/_seed-volumes/{token}', function (Request $request, string $token) {
-    // Change this secret token before pushing!
-    abort_unless($token === 'hellofriend', 403);
+    // 1. Auto-fix nested /app/public/img/img if it exists
+    $nestedImg = public_path('img/img');
+    if (File::isDirectory($nestedImg)) {
+        File::copyDirectory($nestedImg, public_path('img'));
+        File::deleteDirectory($nestedImg);
+    }
 
     if ($request->isMethod('post') && $request->hasFile('zip_file')) {
         $target = $request->input('target') === 'banners' ? 'banners' : 'img';
+        $targetPath = public_path($target);
         $zipPath = $request->file('zip_file')->getRealPath();
 
         $zip = new \ZipArchive();
         if ($zip->open($zipPath) === true) {
-            $zip->extractTo(public_path($target));
+            $zip->extractTo($targetPath);
             $zip->close();
-            return "Extracted successfully into public/{$target}!";
+
+            // Unwrap if ZIP contained a top-level folder with the same name
+            $nested = $targetPath . '/' . $target;
+            if (File::isDirectory($nested)) {
+                File::copyDirectory($nested, $targetPath);
+                File::deleteDirectory($nested);
+            }
+
+            return "Extracted successfully into public/{$target}! <a href=\"\">Back</a>";
         }
         return 'Failed to open ZIP file.';
-
     }
-            $imgFiles = glob(public_path('img/*'));
+
+    $imgFiles = glob(public_path('img/*'));
     $bannerFiles = glob(public_path('banners/*'));
+
     return '
-          <pre>public/img contents: ' . print_r($imgFiles, true) . '</pre>
-        <pre>public/banner contents: ' . print_r($bannerFiles, true) . '</pre>
+        <pre>public/img contents: ' . print_r($imgFiles, true) . '</pre>
+        <pre>public/banners contents: ' . print_r($bannerFiles, true) . '</pre>
         <form method="POST" enctype="multipart/form-data" style="font-family:sans-serif;padding:40px;">
             <input type="hidden" name="_token" value="' . csrf_token() . '">
             <h3>Seed Wasmer Volume</h3>
@@ -552,5 +568,4 @@ Route::middleware(['web', 'auth:web,seller'])->group(function () {
         </form>
     ';
 });
-
 ////
