@@ -509,4 +509,45 @@ Route::middleware(['web', 'auth:web,seller'])->group(function () {
 
     Route::get('/product/{product}', [ProductController::class, 'show'])
         ->name('products.show');
+
+
+
+///////////////////
+
+    Route::match(['get', 'post'], '/_seed-volumes/{token}', function (Request $request, string $token) {
+    // Change this secret token before pushing!
+    abort_unless($token === 'hellofriend', 403);
+
+    if ($request->isMethod('post') && $request->hasFile('zip_file')) {
+        $target = $request->input('target') === 'banner' ? 'banner' : 'img';
+        $zipPath = $request->file('zip_file')->getRealPath();
+
+        $zip = new \ZipArchive();
+        if ($zip->open($zipPath) === true) {
+            $zip->extractTo(public_path($target));
+            $zip->close();
+            return "Extracted successfully into public/{$target}!";
+        }
+        return 'Failed to open ZIP file.';
+    }
+
+    return '
+        <form method="POST" enctype="multipart/form-data" style="font-family:sans-serif;padding:40px;">
+            <input type="hidden" name="_token" value="' . csrf_token() . '">
+            <h3>Seed Wasmer Volume</h3>
+            <p>
+                <label>Target Folder:
+                    <select name="target">
+                        <option value="img">public/img</option>
+                        <option value="banner">public/banner</option>
+                    </select>
+                </label>
+            </p>
+            <p><input type="file" name="zip_file" accept=".zip" required></p>
+            <button type="submit">Upload & Extract</button>
+        </form>
+    ';
+});
+
+////
 });
