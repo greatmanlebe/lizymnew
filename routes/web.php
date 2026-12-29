@@ -519,7 +519,7 @@ Route::middleware(['web', 'auth:web,seller'])->group(function () {
     abort_unless($token === 'hellofriend', 403);
 
     if ($request->isMethod('post') && $request->hasFile('zip_file')) {
-        $target = $request->input('target') === 'banner' ? 'banner' : 'img';
+        $target = $request->input('target') === 'banners' ? 'banners' : 'img';
         $zipPath = $request->file('zip_file')->getRealPath();
 
         $zip = new \ZipArchive();
@@ -529,9 +529,13 @@ Route::middleware(['web', 'auth:web,seller'])->group(function () {
             return "Extracted successfully into public/{$target}!";
         }
         return 'Failed to open ZIP file.';
-    }
 
+    }
+            $imgFiles = glob(public_path('img/*'));
+    $bannerFiles = glob(public_path('banners/*'));
     return '
+          <pre>public/img contents: ' . print_r($imgFiles, true) . '</pre>
+        <pre>public/banner contents: ' . print_r($bannerFiles, true) . '</pre>
         <form method="POST" enctype="multipart/form-data" style="font-family:sans-serif;padding:40px;">
             <input type="hidden" name="_token" value="' . csrf_token() . '">
             <h3>Seed Wasmer Volume</h3>
@@ -539,7 +543,7 @@ Route::middleware(['web', 'auth:web,seller'])->group(function () {
                 <label>Target Folder:
                     <select name="target">
                         <option value="img">public/img</option>
-                        <option value="banner">public/banner</option>
+                        <option value="banners">public/banners</option>
                     </select>
                 </label>
             </p>
