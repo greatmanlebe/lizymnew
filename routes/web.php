@@ -510,7 +510,7 @@ Route::middleware(['web', 'auth:web,seller'])->group(function () {
     Route::get('/product/{product}', [ProductController::class, 'show'])
         ->name('products.show');
 
-
+});
 
 ///////////////////
 
@@ -550,4 +550,3 @@ Route::middleware(['web', 'auth:web,seller'])->group(function () {
 });
 
 ////
-});
