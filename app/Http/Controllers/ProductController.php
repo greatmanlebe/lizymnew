@@ -18,7 +18,10 @@ class ProductController extends Controller
             'product' => $product
         ]);
     }
-
+  public function create()
+        {
+            return inertia('seller/Addproducts');
+        }
     public function update(Request $request, Product $product)
     {
         //if ($product->seller_id !== auth('seller')->id()) {
@@ -76,8 +79,8 @@ class ProductController extends Controller
             'similar' => $similar,
         ]);
     }
-
-    public function create(Request $request)
+    
+    public function store(Request $request)
         {
             $validated = $request->validate([
                 'name' => 'required|string|max:255',
