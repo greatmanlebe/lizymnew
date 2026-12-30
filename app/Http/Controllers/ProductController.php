@@ -48,6 +48,7 @@ class ProductController extends Controller
 
         return redirect('/seller/dashboard')->with('message', 'Product updated successfully!');
     }
+
     public function show(Product $product)
     {
         // Load seller for main product
@@ -75,7 +76,8 @@ class ProductController extends Controller
             'similar' => $similar,
         ]);
     }
-        public function store(Request $request)
+
+    public function create(Request $request)
         {
             $validated = $request->validate([
                 'name' => 'required|string|max:255',
