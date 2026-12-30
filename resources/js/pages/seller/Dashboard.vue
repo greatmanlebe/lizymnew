@@ -1,11 +1,49 @@
 <script setup>
-import { usePage, useForm, Link } from '@inertiajs/vue3'
+import { ref, watch } from 'vue'
+import { usePage, useForm, Link, router } from '@inertiajs/vue3'
 import AppLayout from '@/layouts/main.vue'
+
+const props = defineProps({
+  products: {
+    type: Array,
+    default: () => [],
+  },
+})
 
 const page = usePage()
 const seller = page.props.auth.seller
-const products = page.props.products
-const csrf = page.props.csrf_token
+
+// Reactive list so deleting updates the UI immediately without manual page refresh
+const productList = ref([...props.products])
+watch(
+  () => props.products,
+  (newProducts) => {
+    productList.value = [...(newProducts || [])]
+  }
+)
+
+// Clean success banner without flash messages
+const successMessage = ref('')
+function showSuccess(msg) {
+  successMessage.value = msg
+  setTimeout(() => {
+    successMessage.value = ''
+  }, 4000)
+}
+
+function deleteProduct(id) {
+  if (!confirm('Are you sure you want to delete this product?')) {
+    return
+  }
+
+  router.delete(`/seller/products/${id}`, {
+    preserveScroll: true,
+    onSuccess: () => {
+      productList.value = productList.value.filter((p) => p.id !== id)
+      showSuccess('Product deleted successfully!')
+    },
+  })
+}
 
 const form = useForm({
   seller_id: seller.id,
@@ -40,28 +78,21 @@ const uploadBanner = () => {
     },
   })
 }
-const shareShop = async (slug) => {
 
-  const fullUrl =
-    `${window.location.origin}/shop/${slug}`
+const shareShop = async (slug) => {
+  const fullUrl = `${window.location.origin}/shop/${slug}`
 
   if (navigator.share) {
-
     await navigator.share({
       title: seller.name,
-      url: fullUrl
+      url: fullUrl,
     })
-
     return
   }
 
   await navigator.clipboard.writeText(fullUrl)
-
   alert('Shop link copied!')
 }
-defineProps({
-  products: Array,
-})
 
 const copyAndOpen = (slug) => {
   const url = `/shop/${slug}`
@@ -75,6 +106,11 @@ const copyAndOpen = (slug) => {
 <template>
   <AppLayout>
     <main class="dashboard">
+
+      <!-- Success notification banner -->
+      <div v-if="successMessage" class="alert-success">
+        {{ successMessage }}
+      </div>
 
       <!-- Header -->
       <section class="dashboard-header">
@@ -111,7 +147,6 @@ const copyAndOpen = (slug) => {
               >
                 {{ $t('app.View My Shop') }}
               </a>
-
             </div>
           </div>
         </div>
@@ -148,7 +183,7 @@ const copyAndOpen = (slug) => {
                 @change="bannerForm.shop_banner = $event.target.files[0]"
               >
               <span class="file-button">
-                 {{ $t('app.Choose image') }}
+                {{ $t('app.Choose image') }}
               </span>
             </label>
 
@@ -211,17 +246,17 @@ const copyAndOpen = (slug) => {
               {{ $t('app.Your Products') }}
             </h2>
 
-              <a
-                :href="`/shop/${seller.slug}`"
-                class="btn btn-success"
-                @click.prevent="shareShop(seller.slug)"
-              >
-                {{ $t('app.My Shop') }}
-              </a>
+            <a
+              :href="`/shop/${seller.slug}`"
+              class="btn btn-success"
+              @click.prevent="shareShop(seller.slug)"
+            >
+              {{ $t('app.My Shop') }}
+            </a>
           </div>
 
           <div
-            v-if="products.length === 0"
+            v-if="productList.length === 0"
             class="empty-state"
           >
             <p>{{ $t('app.You have no products yet') }}</p>
@@ -232,7 +267,7 @@ const copyAndOpen = (slug) => {
             class="products-grid"
           >
             <article
-              v-for="product in products"
+              v-for="product in productList"
               :key="product.id"
               class="product-card"
             >
@@ -257,26 +292,13 @@ const copyAndOpen = (slug) => {
               </div>
 
               <div class="product-actions">
-                <form
-                  :action="`/seller/products/${product.id}`"
-                  method="POST"
-                  class="delete-form"
+                <button
+                  type="button"
+                  class="btn btn-danger"
+                  @click="deleteProduct(product.id)"
                 >
-                  <input
-                    type="hidden"
-                    name="_token"
-                    :value="csrf"
-                  >
-                  <input
-                    type="hidden"
-                    name="_method"
-                    value="DELETE"
-                  >
-
-                  <button class="btn btn-danger">
-                    {{ $t('app.delete') }}
-                  </button>
-                </form>
+                  {{ $t('app.delete') }}
+                </button>
 
                 <Link
                   :href="`/seller/products/${product.id}/edit`"
