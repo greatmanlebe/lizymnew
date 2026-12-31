@@ -80,7 +80,7 @@ class ProductController extends Controller
         ]);
     }
 
-    public function update(Request $request, Product $product)
+   public function update(Request $request, Product $product)
     {
         // if ($product->seller_id !== auth('seller')->id()) {
         //     abort(403);
@@ -95,6 +95,7 @@ class ProductController extends Controller
         ]);
 
         if ($request->hasFile('image')) {
+            // Delete the old file ONLY when a new image is uploaded
             $this->deleteImage($product->image);
 
             $imageName = time() . '.' . $request->image->getClientOriginalExtension();
@@ -106,6 +107,9 @@ class ProductController extends Controller
 
             $request->image->move($imagePath, $imageName);
             $validated['image'] = $imageName;
+        } else {
+            // Keep the existing image in the database when no new file is chosen
+            unset($validated['image']);
         }
 
         $product->update($validated);
