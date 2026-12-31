@@ -132,7 +132,7 @@ const copyAndOpen = (slug) => {
               </h2>
             </div>
 
-            <div v-if="seller.certification_status === 'Certified'" class="header-actions">
+           <div v-if="seller.certification_status !== 'Rejected'" class="header-actions">
               <Link
                 href="/seller/products/create"
                 class="btn btn-primary"
@@ -153,7 +153,7 @@ const copyAndOpen = (slug) => {
       </section>
 
       <!-- Certified seller -->
-      <div v-if="seller.certification_status === 'Certified'" class="dashboard-content">
+      <div v-if="seller.certification_status !== 'Rejected'" class="dashboard-content">
 
         <!-- Banner -->
         <section class="card banner-card">
